@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101510">
+  <title>Sizter</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #101510;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 20px;
+      background: #19231c;
+      border-bottom: 1px solid #304637;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #65e99a;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 25px auto;
+      padding: 15px;
+    }
+
+    .welcome, .post {
+      background: #1a241e;
+      padding: 20px;
+      border-radius: 14px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      color: #65e99a;
+    }
+
+    button {
+      background: #65e99a;
+      color: #102016;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 9px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 90px;
+      background: #101510;
+      color: white;
+      border: 1px solid #405747;
+      border-radius: 9px;
+      padding: 12px;
+      margin-bottom: 10px;
+      resize: vertical;
+    }
+
+    nav {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: #19231c;
+      display: flex;
+      justify-content: space-around;
+      padding: 16px 5px;
+      border-top: 1px solid #304637;
+    }
+
+    nav span {
+      color: #65e99a;
+      font-size: 13px;
+    }
+
+    .feed {
+      padding-bottom: 90px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">sizter.</div>
+  <span>🔔</span>
+</header>
+
+<main>
+  <section class="welcome">
+    <h2>Bem-vindo ao Sizter!</h2>
+    <p>Sua comunidade começa aqui.</p>
+  </section>
+
+  <section class="post">
+    <h3>Criar publicação</h3>
+    <textarea id="postText" placeholder="O que está acontecendo?"></textarea>
+    <button onclick="publish()">Publicar</button>
+  </section>
+
+  <section class="feed" id="feed">
+    <h3>Feed da comunidade</h3>
+  </section>
+</main>
+
+<nav>
+  <span>⌂ Início</span>
+  <span>♧ Comunidades</span>
+  <span>＋ Publicar</span>
+  <span>♡ Mensagens</span>
+  <span>♙ Perfil</span>
+</nav>
+
+<script>
+  function publish() {
+    const input = document.getElementById("postText");
+    const text = input.value.trim();
+
+    if (!text) return;
+
+    const post = document.createElement("article");
+    post.className = "post";
+
+    const content = document.createElement("p");
+    content.textContent = text;
+
+    post.appendChild(content);
+    document.getElementById("feed").appendChild(post);
+
+    input.value = "";
+  }
+</script>
+
+</body>
+</html>
