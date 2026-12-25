@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101510">
+  <title>Sizter</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #101510;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 20px;
+      background: #19231c;
+      border-bottom: 1px solid #304637;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #65e99a;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 25px auto;
+      padding: 15px;
+    }
+
+    .welcome, .post {
+      background: #1a241e;
+      padding: 20px;
+      border-radius: 14px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      color: #65e99a;
+    }
+
+    button {
+      background: #65e99a;
+      color: #102016;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 9px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 90px;
+      background: #101510;
+      color: white;
+      border: 1px solid #405747;
+      border-radius: 9px;
+      padding: 12px;
+      margin-bottom: 10px;
+      resize: vertical;
+    }
